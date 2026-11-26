@@ -4,7 +4,7 @@ Live dashboard of GitHub traffic (clones, unique cloners, views, unique visitors
 for the Tatar ecosystem, aggregated across all repos with all-time totals and
 14-day growth.
 
-**Live page:** https://ochmunkh.github.io/tatar-stats/
+**Live page:** https://ochmunkh.github.io/Tatar-Stats/
 
 ## How it works
 
