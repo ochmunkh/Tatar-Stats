@@ -1,71 +1,71 @@
 {
-  "updated": "2026-12-07",
+  "updated": "2026-12-14",
   "tagline": "Build Secure Mongolia",
   "repos": [
     {
       "name": "Tatar Kuber",
       "slug": "Tatar-Kuber",
       "icon": "kuber",
-      "clones": 2414,
-      "clones_g": 208,
-      "cloners": 970,
-      "cloners_g": 73,
-      "views": 2739,
-      "views_g": 37,
-      "visitors": 414,
-      "visitors_g": 10
+      "clones": 2498,
+      "clones_g": 173,
+      "cloners": 1000,
+      "cloners_g": 67,
+      "views": 2742,
+      "views_g": 27,
+      "visitors": 417,
+      "visitors_g": 9
     },
     {
       "name": "Tatar Kuber Lab",
       "slug": "Tatar-Kuber-Lab",
       "icon": "lab",
-      "clones": 502,
-      "clones_g": 32,
-      "cloners": 319,
-      "cloners_g": 24,
-      "views": 336,
-      "views_g": 0,
-      "visitors": 103,
-      "visitors_g": 0
+      "clones": 508,
+      "clones_g": 18,
+      "cloners": 325,
+      "cloners_g": 15,
+      "views": 338,
+      "views_g": 2,
+      "visitors": 105,
+      "visitors_g": 2
     },
     {
       "name": "Tatar Triage",
       "slug": "Tatar-Triage",
       "icon": "triage",
-      "clones": 2292,
-      "clones_g": 527,
-      "cloners": 723,
-      "cloners_g": 137,
-      "views": 1255,
-      "views_g": 99,
-      "visitors": 149,
-      "visitors_g": 16
+      "clones": 2643,
+      "clones_g": 714,
+      "cloners": 830,
+      "cloners_g": 200,
+      "views": 1358,
+      "views_g": 173,
+      "visitors": 165,
+      "visitors_g": 26
     },
     {
       "name": "Tatar Shield",
       "slug": "Tatar-Shield",
       "icon": "shield",
-      "clones": 244,
-      "clones_g": 6,
-      "cloners": 164,
-      "cloners_g": 6,
+      "clones": 246,
+      "clones_g": 5,
+      "cloners": 166,
+      "cloners_g": 5,
       "views": 745,
-      "views_g": 4,
+      "views_g": 1,
       "visitors": 109,
-      "visitors_g": 3
+      "visitors_g": 1
     },
     {
       "name": "Tatar Relay",
       "slug": "Tatar-Relay",
       "icon": "relay",
-      "clones": 550,
-      "clones_g": 40,
-      "cloners": 262,
-      "cloners_g": 21,
+      "clones": 562,
+      "clones_g": 25,
+      "cloners": 270,
+      "cloners_g": 17,
       "views": 761,
-      "views_g": 18,
+      "views_g": 6,
       "visitors": 87,
-      "visitors_g": 8
+      "visitors_g": 5
     }
   ]
 }
